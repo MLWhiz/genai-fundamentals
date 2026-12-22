@@ -1,5 +1,7 @@
 # GRPO in Code: Teach a Model to Reason with a Reward You Can Compute
 
+Post: [mlwhiz.com/p/grpo-in-code-verifiable-rewards](https://www.mlwhiz.com/p/grpo-in-code-verifiable-rewards)
+
 *genAI Fundamentals Part 7 (Hands-On Lab II): train `Qwen/Qwen2.5-1.5B-Instruct` on GSM8K with GRPO using a Python reward function instead of preference pairs or a reward model.*
 
 ## Summary

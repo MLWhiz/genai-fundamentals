@@ -76,6 +76,8 @@ The hands-on companion to Part 5. Takes Qwen3.5-0.8B-Base through SFT (twice, fu
 
 **Notebook:** `7. GRPO in Code/grpo-in-code-verifiable-rewards.ipynb`
 
+**Blog post:** [GRPO in Code: Teach a Model to Reason with a Reward You Can Compute](https://www.mlwhiz.com/p/grpo-in-code-verifiable-rewards)
+
 Trains `Qwen/Qwen2.5-1.5B-Instruct` on GSM8K with GRPO and a Python reward function on one GPU (250 steps, `bf16=True`), plus a controlled 40-step `grpo` vs. `dapo` normalization ablation.
 
 ---
@@ -90,7 +92,7 @@ Trains `Qwen/Qwen2.5-1.5B-Instruct` on GSM8K with GRPO and a Python reward funct
 | 4 | [Pretraining 101: Data, Scale, and the Loss Function](https://www.mlwhiz.com/p/pretraining-101-data-scale-and-the) | `4. Pretraining 101/` |
 | 5 | [Post-Training 101: From Base Model to Assistant](https://www.mlwhiz.com/p/post-training-101-from-base-model) | [`5. Post-Training 101/`](5.%20Post-Training%20101/) (code snippets) |
 | 6 | [Post-Training in Code: Fine-Tune Your Own Assistant with SFT and DPO](https://www.mlwhiz.com/p/post-training-in-code-sft-dpo) | [`6. Post-Training in Code/`](6.%20Post-Training%20in%20Code/) |
-| 7 | GRPO in Code: Teach a Model to Reason with a Reward You Can Compute *(coming soon)* | [`7. GRPO in Code/`](7.%20GRPO%20in%20Code/) |
+| 7 | [GRPO in Code: Teach a Model to Reason with a Reward You Can Compute](https://www.mlwhiz.com/p/grpo-in-code-verifiable-rewards) | [`7. GRPO in Code/`](7.%20GRPO%20in%20Code/) |
 
 ## Related
 
